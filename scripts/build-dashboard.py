@@ -505,8 +505,8 @@ def parse_top_topics(markdown: str) -> list[dict[str, Any]]:
           sources, source_urls = _extract_plain_lines_after_label(block_lines, i, 10)
       if _is_label_line(line, "事件摘要", "这件事") or _extract_inline_label_text(line, "事件摘要", "这件事"):
         summary = _extract_labeled_text(block_lines, i, ("事件摘要", "这件事"), 900)
-      if _is_label_line(line, "为什么对美国留学生重要", "为什么值得写") or _extract_inline_label_text(line, "为什么对美国留学生重要", "为什么值得写"):
-        why = _extract_labeled_text(block_lines, i, ("为什么对美国留学生重要", "为什么值得写"), 1100)
+      if _is_label_line(line, "如何利用选题", "如何利用", "为什么对美国留学生重要", "为什么值得写") or _extract_inline_label_text(line, "如何利用选题", "如何利用", "为什么对美国留学生重要", "为什么值得写"):
+        why = _extract_labeled_text(block_lines, i, ("如何利用选题", "如何利用", "为什么对美国留学生重要", "为什么值得写"), 1100)
       if _is_label_line(line, "职业机会信号", "可写角度", "什么方向展开") or _extract_inline_label_text(line, "职业机会信号", "可写角度", "什么方向展开"):
         signal = _extract_labeled_text(block_lines, i, ("职业机会信号", "可写角度", "什么方向展开"), 1100)
       if _is_label_line(line, "适合平台") or _extract_inline_label_text(line, "适合平台"):
