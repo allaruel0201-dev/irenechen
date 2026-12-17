@@ -44,3 +44,14 @@
 ## 重审流程
 - 运营者指出主推不符口径时：撤出主推→降备选并保留分数与理由→在「不建议写的热点」记录该叙事→在「题材审计与来源扫描说明」写重审原因与替换项→重发并记录新旧 commit。
 
+---
+
+# 2026-12-17 修订（公司门槛）
+
+## 只看行业头部公司
+- 主推与备选只收所处赛道全球或美国的行业前 3-5 名，或市值／营收／管理规模／品牌具备定价权的公司。
+- 金融：八大投行、Elite boutique、顶级资管／私募／另类资管／对冲基金／量化／HFT；咨询：MBB、Big4、埃森哲；科技：Apple、Microsoft、Alphabet、Amazon、Meta、Nvidia、Broadcom、TSMC、Micron、AMD、Intel、ARM、Oracle 及头部 AI 实验室（OpenAI、Anthropic、xAI）。
+- 创业公司、mid-cap、小规模并购标的与交易对手的融资、并购、裁员、产品、人事动态不进入主推和备选，数字再完整也不写（如 Vanta 裁员、AppLovin 对 Criteo 的要约）。
+- 头部公司主导、小公司只作交易对手或客户出现的事件可以入选（如 Apple 与 Micron、SpaceX 与 Broadcom）。
+- 是否属于头部存疑时按更严格口径：不写，或只入「不建议写的热点」。
+
